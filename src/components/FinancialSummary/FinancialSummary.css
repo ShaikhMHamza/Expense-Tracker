@@ -1,0 +1,100 @@
+.financial-summary {
+  padding: 30px;
+  border-radius: 16px;
+  margin: 30px 0;
+  background: linear-gradient(135deg, #f8f9fb, #e8ecf3);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.financial-summary:hover {
+  transform: translateY(-3px);
+}
+
+.summary-title {
+  text-align: center;
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.summary-divider {
+  width: 80px;
+  height: 4px;
+  background-color: #1f2937;
+  border: none;
+  border-radius: 2px;
+  margin: 0 auto 25px auto;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.summary-item {
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.summary-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.amount {
+  font-size: 1.6em;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.income-amount {
+  color: #2ecc71;
+}
+
+.expense-amount {
+  color: #e74c3c;
+}
+.balance-positive,
+.balance-negative,
+.balance-zero {
+  border: none;
+}
+
+.balance-amount {
+  color: #1e293b;
+}
+
+.balance-warning {
+  color: #e74c3c;
+  font-style: italic;
+  margin-top: 8px;
+  font-size: 0.95em;
+}
+
+.clear-btn {
+  margin-top: 30px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1em;
+}
+
+.clear-btn:hover {
+  background: linear-gradient(135deg, #c0392b, #96281b);
+  transform: scale(1.05);
+}

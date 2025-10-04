@@ -1,0 +1,109 @@
+.expense-list {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.expense-list:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.expense-list h3 {
+  font-size: 1.4rem;
+  color: #5a0f0f;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.divider {
+  border: none;
+  border-bottom: 2px solid #d32f2f;
+  width: 60px;
+  margin-bottom: 1.5rem;
+}
+
+.no-expenses {
+  text-align: center;
+  color: #7b8b8a;
+  font-style: italic;
+  padding: 2rem 0;
+}
+
+.expense-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(211, 47, 47, 0.05);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.expense-item:hover {
+  background: rgba(211, 47, 47, 0.1);
+  transform: scale(1.01);
+}
+
+.expense-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.expense-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.expense-title {
+  font-weight: 500;
+}
+
+.expense-amount {
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+.expense-meta {
+  font-size: 0.8rem;
+  color: #8d8d8d;
+  display: flex;
+  justify-content: space-between;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+  color: #9b1c1c;
+}
+
+.expense-total {
+  text-align: right;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: 1rem;
+}

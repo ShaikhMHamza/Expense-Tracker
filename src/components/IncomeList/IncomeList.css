@@ -1,0 +1,109 @@
+.income-list {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.income-list:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.income-list h3 {
+  font-size: 1.4rem;
+  color: #1a3d2b;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.divider {
+  border: none;
+  border-bottom: 2px solid #2e7d32;
+  width: 60px;
+  margin-bottom: 1.5rem;
+}
+
+.no-income {
+  text-align: center;
+  color: #7b8b8a;
+  font-style: italic;
+  padding: 2rem 0;
+}
+
+.income-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.income-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(46, 125, 50, 0.05);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.income-item:hover {
+  background: rgba(46, 125, 50, 0.1);
+  transform: scale(1.01);
+}
+
+.income-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.income-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.income-description {
+  font-weight: 500;
+}
+
+.income-amount {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.income-meta {
+  font-size: 0.8rem;
+  color: #8d8d8d;
+  display: flex;
+  justify-content: space-between;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+  color: #9b1c1c;
+}
+
+.income-total {
+  text-align: right;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-top: 1rem;
+}
